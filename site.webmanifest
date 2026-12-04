@@ -4,8 +4,8 @@
   "description": "Java Backend and API Integration Developer portfolio",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f3efe6",
-  "theme_color": "#0e6b4d",
+  "background_color": "#eef2ff",
+  "theme_color": "#4f46e5",
   "lang": "en",
   "icons": [
     {
